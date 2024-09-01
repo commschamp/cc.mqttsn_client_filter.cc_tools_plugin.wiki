@@ -7,7 +7,7 @@ The **CC MQTT-SN Client Filter** plugin is expected to be listed in the "Filter"
 
 ![image: available mqttsn filter plugin](image/available_mqttsn_client_filter.png)
 
-Select socket such as "CC UDP/IP Client Socket" and configure it accordingly. The
+Select socket such as "CC UDP/IP Socket" and configure it accordingly. The
 MQTT-SN filter plugin is also expected to be configured as needed.
 
 ![image: udp config](image/udp_config.png)
@@ -18,7 +18,7 @@ possible to configure either topic string or pre-defined topic ID.
 
 ![image: subscribe config](image/sub_topics.png)
 
-When the CommsChampion Tools are going to be used to publish messages to the broker as well then
+When the CommsChampion Tools are going to be used to publish messages to the gateway as well then
 there is a need to provide publish topic / QoS configuration. The plugin configuration allows
 setting the default values. Similar to subscription it is possible to update either
 topic string or predefined topic ID.
@@ -27,7 +27,7 @@ topic string or predefined topic ID.
 
 ## Connecting
 
-When the plugins are applied there is a need to connect the UPD/IP socket to the broker.
+When the plugins are applied there is a need to connect the UPD/IP socket to the gateway.
 
 ![image: connect socket](image/socket_connect.png)
 
@@ -35,7 +35,7 @@ When the socket is connected the filter plugin sends appropriate **CONNECT** AND
 MQTT-SN messages in the background to allow the reception of the messages. If no error pop-up message
 appeared then the connection is established and the tool is ready to send / receive messages.
 
-Any messages that the broker sends to the tool get processed by the filter and the payload is
+Any messages that the gateway sends to the tool get processed by the filter and the payload is
 delivered to the protocol plugin for processing. As the result the reported protocol messages
 get displayed in the "All Messages" area.
 
